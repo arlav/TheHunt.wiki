@@ -12,6 +12,10 @@ https://consensys.net/grants/
 https://esp.ethereum.foundation/en/
 Guide: https://esp.ethereum.foundation/en/guide/
 
-# Polygon Studio - HackerLink
+# Polygon Studio
 https://venturebeat.com/2021/07/20/polygon-studio-will-offer-100m-to-fund-gaming-nft-projects/
 https://hackerlink.io/en/grant/Polygon/1
+https://www.polygongrantshackathon.com/
+
+# xDai
+https://www.xdaichain.com/for-developers/grants
