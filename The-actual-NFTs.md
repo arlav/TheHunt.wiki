@@ -9,6 +9,7 @@ Add interior elements, door knobs, window frames and such to make it feel at hom
 
 ## Export Animation to .glb 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/XhohqBlAAY4/0.jpg)](http://www.youtube.com/watch?v=XhohqBlAAY4)
+---
 https://www.youtube.com/watch?v=XhohqBlAAY4
 
 ## Add illustrations to the 3D background
