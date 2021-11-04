@@ -13,7 +13,11 @@ Add interior elements, door knobs, window frames and such to make it feel at hom
 https://www.youtube.com/watch?v=XhohqBlAAY4
 
 https://www.polygonalmind.com/blog-posts/export-a-gltfglb-with-several-animations
+---
+- Playing with textures and .glb files on-line
+https://sandbox.babylonjs.com/
 
 ## Add illustrations to the 3D background
 Every NFT is linked to a certain game - the illustration shows some game elements next to the 3D model. We can have an artist draw these, only 10 types are there.
+
 
